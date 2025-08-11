@@ -1,0 +1,325 @@
+{
+    "Clothing": {
+      "Men’s": {
+        "Shirts": ["T-Shirts", "Dress Shirts", "Polos", "Flannel", "Henleys"],
+        "Pants": ["Jeans", "Chinos", "Shorts", "Cargo Pants", "Joggers"],
+        "Jackets": ["Blazers", "Hoodies", "Coats", "Raincoats", "Denim Jackets"],
+        "Suits": ["Two-Piece", "Tuxedos", "Slim Fit"],
+        "Activewear": ["Gym Shorts", "Tracksuits", "Compression Gear", "Running Shirts"],
+        "Underwear & Socks": ["Boxers", "Briefs", "Socks", "Thermal Underwear"],
+        "Sleepwear": ["Pajamas", "Robes", "Sleep Shorts"],
+        "Swimwear": ["Trunks", "Board Shorts", "Rash Guards"],
+        "Shoes": ["Sneakers", "Formal Shoes", "Boots", "Sandals", "Loafers"],
+        "Accessories": ["Ties", "Belts", "Hats", "Wallets", "Cufflinks"],
+        "Eco-Friendly": ["Organic Cotton Shirts", "Recycled Polyester Jackets", "Hemp Pants"]
+      },
+      "Women’s": {
+        "Tops": ["Blouses", "T-Shirts", "Tank Tops", "Sweaters", "Tunics"],
+        "Dresses": ["Casual", "Evening", "Maxi", "Sundresses", "Wrap Dresses"],
+        "Pants": ["Leggings", "Jeans", "Skirts", "Capris", "Palazzo Pants"],
+        "Outerwear": ["Coats", "Cardigans", "Jackets", "Ponchos", "Trench Coats"],
+        "Activewear": ["Sports Bras", "Yoga Pants", "Running Shorts", "Tank Tops"],
+        "Lingerie & Sleepwear": ["Bras", "Panties", "Pajamas", "Nightgowns", "Camisoles"],
+        "Maternity Wear": ["Maternity Dresses", "Maternity Tops", "Maternity Jeans", "Nursing Bras"],
+        "Shoes": ["Heels", "Flats", "Sandals", "Wedges", "Ankle Boots"],
+        "Accessories": ["Scarves", "Jewelry", "Handbags", "Sunglasses", "Hair Clips"],
+        "Eco-Friendly": ["Bamboo Leggings", "Sustainable Dresses", "Recycled Wool Coats"]
+      },
+      "Kids’": {
+        "Boys": ["T-Shirts", "Pants", "Jackets", "Swimwear", "School Uniforms"],
+        "Girls": ["Dresses", "Tops", "Skirts", "Leggings", "Dancewear"],
+        "Babies": ["Onesies", "Bibs", "Sleepwear", "Booties", "Rompers"],
+        "Shoes": ["Sneakers", "Sandals", "Slippers", "Rain Boots"],
+        "Eco-Friendly": ["Organic Cotton Onesies", "Recycled Fabric Jackets", "Biodegradable Shoes"]
+      },
+      "Unisex": ["T-Shirts", "Hoodies", "Caps", "Sweatshirts", "Overalls"],
+      "Luxury Apparel": ["Designer Shirts", "Couture Dresses", "Premium Outerwear"]
+    },
+    "Electronics": {
+      "Computers & Laptops": {
+        "Laptops": ["Gaming", "Ultrabooks", "Chromebooks", "2-in-1s"],
+        "Desktops": ["All-in-Ones", "Towers", "Mini PCs", "Workstations"],
+        "Computer Components": ["CPUs", "Graphics Cards", "RAM", "Storage Drives", "Motherboards"],
+        "Accessories": ["Keyboards", "Mice", "Monitors", "Webcams", "Cooling Pads"]
+      },
+      "Mobile Devices": {
+        "Smartphones": ["Android", "iOS", "Foldable Phones"],
+        "Tablets": ["Standard", "Kids", "Drawing Tablets"],
+        "Accessories": ["Cases", "Chargers", "Screen Protectors", "Headsets", "Stylus Pens"]
+      },
+      "Audio": {
+        "Headphones": ["Over-Ear", "In-Ear", "Noise-Cancelling", "Gaming Headsets"],
+        "Speakers": ["Bluetooth", "Smart Speakers", "Soundbars", "Portable"],
+        "Earbuds": ["Wired", "Wireless", "True Wireless"]
+      },
+      "Cameras": {
+        "DSLR & Mirrorless": [],
+        "Point-and-Shoot": [],
+        "Action Cameras": [],
+        "Drones": ["Camera Drones", "Racing Drones"],
+        "Accessories": ["Lenses", "Tripods", "Bags", "Memory Cards", "Gimbals"]
+      },
+      "Home Electronics": {
+        "TVs": ["LED", "OLED", "Smart TVs", "4K TVs", "Projectors"],
+        "Home Theater Systems": ["Receivers", "Speakers", "Subwoofers"],
+        "Streaming Devices": ["Roku", "Fire Stick", "Chromecast", "Apple TV"]
+      },
+      "Gaming": {
+        "Consoles": ["PlayStation", "Xbox", "Nintendo", "Retro Consoles"],
+        "Games": ["Action", "Adventure", "Sports", "Simulation"],
+        "Accessories": ["Controllers", "Headsets", "VR Gear", "Gaming Chairs"]
+      },
+      "Wearables": {
+        "Smartwatches": ["Fitness", "Fashion", "Kids"],
+        "Fitness Trackers": [],
+        "Accessories": ["Bands", "Chargers", "Screen Protectors"]
+      },
+      "Smart Home Devices": {
+        "Smart Lighting": ["Bulbs", "Strips", "Panels"],
+        "Smart Security": ["Cameras", "Doorbells", "Locks"],
+        "Smart Thermostats": [],
+        "Smart Plugs": [],
+        "Voice Assistants": ["Echo", "Google Nest", "HomePod"]
+      },
+      "Eco-Friendly": ["Energy-Saving Chargers", "Recycled Plastic Accessories", "Solar-Powered Gadgets"]
+    },
+    "Home & Kitchen": {
+      "Furniture": {
+        "Living Room": ["Sofas", "Coffee Tables", "TV Stands", "Recliners", "Sectionals"],
+        "Bedroom": ["Beds", "Dressers", "Nightstands", "Mattresses", "Wardrobes"],
+        "Dining Room": ["Tables", "Chairs", "Bar Stools", "Buffets"],
+        "Office": ["Desks", "Chairs", "Shelves", "Bookcases"]
+      },
+      "Decor": {
+        "Wall Art": ["Paintings", "Posters", "Mirrors", "Wall Decals"],
+        "Lighting": ["Lamps", "Chandeliers", "String Lights", "Ceiling Fans"],
+        "Rugs & Carpets": ["Area Rugs", "Runners"],
+        "Plants & Vases": ["Artificial Plants", "Pots", "Terrariums"],
+        "Window Treatments": ["Curtains", "Blinds", "Shades", "Shutters"]
+      },
+      "Kitchen": {
+        "Cookware": ["Pans", "Pots", "Bakeware", "Pressure Cookers"],
+        "Appliances": ["Blenders", "Microwaves", "Coffee Makers", "Toasters", "Air Fryers"],
+        "Utensils": ["Cutlery", "Spatulas", "Knives", "Cooking Spoons"],
+        "Storage": ["Containers", "Shelves", "Spice Racks", "Canisters"],
+        "Dining": ["Plates", "Glasses", "Mugs", "Flatware Sets"]
+      },
+      "Bedding & Bath": {
+        "Bedding": ["Sheets", "Comforters", "Pillows", "Blankets", "Mattress Toppers"],
+        "Towels": ["Bath", "Hand", "Beach", "Washcloths"],
+        "Bath Accessories": ["Mats", "Shower Curtains", "Soap Dispensers", "Vanity Trays"]
+      },
+      "Appliances": {
+        "Kitchen Appliances": ["Refrigerators", "Ovens", "Dishwashers", "Freezers"],
+        "Home Appliances": ["Washing Machines", "Dryers", "Vacuum Cleaners", "Irons"]
+      },
+      "Storage & Organization": {
+        "Shelves": ["Wall Shelves", "Freestanding"],
+        "Bins & Baskets": ["Plastic", "Wicker"],
+        "Closet Systems": ["Hangers", "Shoe Racks"],
+        "Under-Bed Storage": []
+      },
+      "Cleaning Supplies": ["Brooms", "Mops", "Vacuum Bags", "Cleaning Solutions", "Dusters"],
+      "Eco-Friendly": ["Bamboo Furniture", "Biodegradable Cleaning Products", "Recycled Rugs"]
+    },
+    "Beauty & Personal Care": {
+      "Skincare": ["Cleansers", "Moisturizers", "Serums", "Sunscreen", "Masks", "Toners"],
+      "Skincare Tools": ["Facial Rollers", "Dermaplaners", "Cleansing Brushes", "LED Masks"],
+      "Makeup": {
+        "Face": ["Foundation", "Blush", "Concealer", "Powder"],
+        "Eyes": ["Mascara", "Eyeshadow", "Eyeliner", "Brow Pencils"],
+        "Lips": ["Lipstick", "Gloss", "Lip Balm", "Liners"]
+      },
+      "Haircare": {
+        "Shampoo & Conditioner": ["Dry Shampoo", "Deep Conditioners"],
+        "Styling": ["Gels", "Sprays", "Waxes", "Heat Protectants"],
+        "Tools": ["Dryers", "Straighteners", "Curlers", "Brushes"]
+      },
+      "Fragrances": ["Perfumes", "Colognes", "Body Mists", "Gift Sets", "Solid Perfumes"],
+      "Personal Care": {
+        "Oral Care": ["Toothbrushes", "Toothpaste", "Floss", "Mouthwash"],
+        "Shaving": ["Razors", "Creams", "Trimmers", "Aftershave"],
+        "Beard Care": ["Oils", "Balms", "Combs", "Beard Wash"],
+        "Nail Care": ["Polish", "Clippers", "Files", "Manicure Kits"],
+        "Deodorants": ["Roll-On", "Stick", "Natural"],
+        "Bath & Body": ["Soaps", "Body Wash", "Lotions", "Scrubs"]
+      },
+      "Eco-Friendly": ["Organic Skincare", "Reusable Makeup Pads", "Biodegradable Razors"]
+    },
+    "Sports & Outdoors": {
+      "Fitness": {
+        "Equipment": ["Treadmills", "Dumbbells", "Resistance Bands", "Kettlebells"],
+        "Apparel": ["Running Shoes", "Gym Wear", "Swimwear", "Compression Socks"],
+        "Accessories": ["Yoga Mats", "Water Bottles", "Gym Bags", "Fitness Trackers"]
+      },
+      "Outdoor Gear": {
+        "Camping": ["Tents", "Sleeping Bags", "Camp Chairs", "Stoves"],
+        "Hiking": ["Backpacks", "Boots", "Trekking Poles", "Compasses"],
+        "Fishing": ["Rods", "Tackle Boxes", "Bait", "Reels"]
+      },
+      "Sports": {
+        "Team Sports": ["Soccer Balls", "Basketballs", "Volleyballs", "Baseballs"],
+        "Individual Sports": ["Tennis Rackets", "Golf Clubs", "Skateboards", "Boxing Gloves"],
+        "Winter Sports Gear": ["Skis", "Snowboards", "Ice Skates", "Sleds"],
+        "Protective Gear": ["Helmets", "Pads", "Mouthguards", "Shin Guards"]
+      },
+      "Bikes & Scooters": {
+        "Bicycles": ["Road", "Mountain", "Hybrid", "Electric Bikes"],
+        "Electric Scooters": [],
+        "Accessories": ["Helmets", "Locks", "Lights", "Pumps"]
+      },
+      "Eco-Friendly": ["Recycled Yoga Mats", "Sustainable Apparel", "Solar Camping Gear"]
+    },
+    "Toys & Games": {
+      "Age Group": {
+        "Babies": ["Rattles", "Teethers", "Activity Gyms", "Musical Toys"],
+        "Toddlers": ["Building Blocks", "Plush Toys", "Ride-Ons", "Shape Sorters"],
+        "Kids": ["Action Figures", "Dolls", "Playsets", "Craft Kits"],
+        "Teens": ["Board Games", "Puzzles", "Card Games", "Strategy Games"]
+      },
+      "Type": {
+        "Educational": ["Science Kits", "Learning Tablets", "STEM Toys", "Language Games"],
+        "Outdoor": ["Trampolines", "Kites", "Water Guns", "Sports Sets"],
+        "Electronic": ["Remote-Control Cars", "Drones", "Robots", "Coding Toys"]
+      },
+      "Characters": ["Disney", "Marvel", "LEGO Themes", "Harry Potter", "Pokémon"],
+      "Eco-Friendly": ["Wooden Toys", "Recycled Plastic Playsets", "Organic Plush Toys"]
+    },
+    "Jewelry & Accessories": {
+      "Jewelry": {
+        "Necklaces": ["Pendants", "Chains"],
+        "Earrings": ["Studs", "Hoops"],
+        "Rings": ["Engagement", "Fashion"],
+        "Bracelets": ["Bangles", "Cuffs"],
+        "Sets": [],
+        "Fine Jewelry": ["Gold", "Silver", "Gemstones"]
+      },
+      "Watches": ["Smartwatches", "Analog Watches", "Sports Watches", "Luxury Watches"],
+      "Accessories": ["Sunglasses", "Wallets", "Belts", "Bags", "Hair Accessories", "Keychains"],
+      "Eco-Friendly": ["Recycled Metal Jewelry", "Sustainable Leather Bags", "Bamboo Sunglasses"]
+    },
+    "Food & Grocery": {
+      "Pantry": {
+        "Snacks": ["Chips", "Nuts", "Candy", "Granola Bars"],
+        "Canned Goods": ["Soups", "Vegetables", "Fruits", "Beans"],
+        "Spices & Seasonings": ["Salt", "Pepper", "Herbs", "Spice Blends"],
+        "Pasta & Grains": ["Rice", "Pasta", "Quinoa", "Oats"]
+      },
+      "Beverages": ["Coffee & Tea", "Soft Drinks", "Juices", "Energy Drinks", "Water"],
+      "Alcoholic Beverages": ["Wine", "Beer", "Spirits", "Cocktail Mixers"],
+      "Fresh": {
+        "Fruits & Vegetables": ["Organic", "Seasonal"],
+        "Meat & Seafood": ["Beef", "Chicken", "Fish"],
+        "Dairy": ["Milk", "Cheese", "Yogurt", "Butter"],
+        "Eggs": ["Organic", "Free-Range"]
+      },
+      "Bakery": ["Bread", "Cakes & Pastries", "Cookies", "Donuts", "Bagels"],
+      "Frozen": ["Ice Cream", "Meals", "Pizza", "Vegetables"],
+      "Prepared Meals": ["Ready-to-Eat Salads", "Meal Kits", "Pre-Cooked Entrees", "Sushi"],
+      "Eco-Friendly": ["Organic Snacks", "Sustainable Packaging Meals", "Fair Trade Coffee"]
+    },
+    "Automotive": {
+      "Parts": ["Tires", "Batteries", "Brakes", "Filters", "Spark Plugs"],
+      "Accessories": ["Car Mats", "Seat Covers", "Dash Cams", "Car Organizers", "Sun Shades"],
+      "Tools": ["Wrenches", "Jacks", "Diagnostic Tools", "Tire Inflators", "Tool Kits"],
+      "Car Care": ["Waxes", "Cleaners", "Polishes", "Detailing Kits"],
+      "Car Electronics": ["GPS Units", "Car Stereos", "Backup Cameras", "Bluetooth Adapters"],
+      "Fluids": ["Motor Oil", "Coolant", "Brake Fluid", "Transmission Fluid"],
+      "Eco-Friendly": ["Biodegradable Cleaners", "Recycled Rubber Mats", "Eco-Friendly Tires"]
+    },
+    "Books, Movies & Music": {
+      "Books": {
+        "Fiction": ["Novels", "Sci-Fi", "Fantasy", "Mystery"],
+        "Non-Fiction": ["Biographies", "Self-Help", "Cookbooks", "History"],
+        "Kids’ Books": ["Picture Books", "Chapter Books", "Educational"],
+        "Textbooks": ["School", "College", "Professional"]
+      },
+      "Movies & TV": ["DVDs/Blu-rays", "Digital Downloads", "Box Sets", "4K UHD"],
+      "Music": {
+        "Vinyl Records": [],
+        "CDs": [],
+        "Instruments": ["Guitars", "Keyboards", "Drums", "Violins"],
+        "Accessories": ["Strings", "Picks", "Stands"]
+      },
+      "Eco-Friendly": ["Recycled Paper Books", "Sustainable Vinyl", "Eco-Friendly Instrument Cases"]
+    },
+    "Pets": {
+      "Pet Type": {
+        "Dogs": ["Food", "Collars", "Leashes", "Beds"],
+        "Cats": ["Litter", "Toys", "Beds", "Scratching Posts"],
+        "Birds": ["Cages", "Feed", "Perches", "Toys"],
+        "Fish": ["Tanks", "Filters", "Aquarium Decor", "Food"],
+        "Small Animals": ["Cages", "Food", "Bedding", "Wheels"]
+      },
+      "Supplies": ["Food", "Grooming", "Toys", "Health Products", "Training Aids"],
+      "Eco-Friendly": ["Organic Pet Food", "Recycled Toys", "Biodegradable Litter"]
+    },
+    "Health & Wellness": {
+      "Supplements": ["Vitamins", "Protein Powders", "Herbal Remedies", "Probiotics", "Collagen"],
+      "Medical": {
+        "First Aid": ["Bandages", "Thermometers", "Antiseptics", "First Aid Kits"],
+        "Mobility": ["Walkers", "Crutches", "Wheelchairs", "Canes"],
+        "Monitoring": ["Blood Pressure Monitors", "Glucose Meters", "Pulse Oximeters"]
+      },
+      "Wellness": ["Aromatherapy", "Massage Tools", "Meditation Aids", "Sleep Aids"],
+      "Eco-Friendly": ["Natural Supplements", "Reusable Wellness Tools", "Organic Essential Oils"]
+    },
+    "Office Products": {
+      "Office Supplies": ["Pens", "Notebooks", "Paper", "Staplers", "Sticky Notes"],
+      "Office Electronics": ["Printers", "Scanners", "Calculators", "Shredders"],
+      "Office Furniture": ["Desks", "Chairs", "File Cabinets", "Standing Desks"],
+      "Storage & Organization": ["File Folders", "Binders", "Desk Organizers", "Storage Boxes"],
+      "Eco-Friendly": ["Recycled Paper", "Sustainable Desk Accessories", "Bamboo Organizers"]
+    },
+    "Patio, Lawn & Garden": {
+      "Patio Furniture": ["Chairs", "Tables", "Umbrellas", "Swing Sets"],
+      "Grills & Accessories": ["Gas Grills", "Charcoal Grills", "Grill Covers", "Smokers"],
+      "Garden Tools": ["Shovels", "Rakes", "Pruners", "Hoes"],
+      "Plants & Seeds": ["Flowers", "Vegetables", "Herbs", "Trees"],
+      "Lawn Care": ["Mowers", "Trimmers", "Fertilizers", "Sprinklers"],
+      "Eco-Friendly": ["Solar-Powered Lights", "Organic Fertilizers", "Recycled Planters"]
+    },
+    "Tools & Home Improvement": {
+      "Power Tools": ["Drills", "Saws", "Sanders", "Grinders"],
+      "Hand Tools": ["Hammers", "Screwdrivers", "Pliers", "Wrenches"],
+      "Home Improvement Supplies": ["Paint", "Brushes", "Ladders", "Tiles"],
+      "Hardware": ["Nails", "Screws", "Locks", "Hinges"],
+      "Plumbing": ["Faucets", "Pipes", "Fittings", "Water Heaters"],
+      "Electrical": ["Wires", "Switches", "Bulbs", "Circuit Breakers"],
+      "Safety Equipment": ["Hard Hats", "Gloves", "Safety Glasses", "Ear Protection"],
+      "Eco-Friendly": ["Low-VOC Paint", "Recycled Tools", "Energy-Efficient Bulbs"]
+    },
+    "Baby": {
+      "Baby Clothing": ["Onesies", "Pajamas", "Jackets", "Socks"],
+      "Baby Gear": ["Strollers", "Car Seats", "High Chairs", "Baby Carriers"],
+      "Feeding": ["Bottles", "Pacifiers", "Bibs", "Breast Pumps"],
+      "Diapering": ["Diapers", "Wipes", "Changing Mats", "Diaper Bags"],
+      "Toys": ["Rattles", "Teethers", "Plush Toys", "Play Mats"],
+      "Nursery": ["Cribs", "Bedding", "Monitors", "Rockers"],
+      "Eco-Friendly": ["Organic Diapers", "Sustainable Crib Bedding", "Wooden Toys"]
+    },
+    "Arts, Crafts & Sewing": {
+      "Art Supplies": ["Paints", "Brushes", "Canvases", "Sketchbooks"],
+      "Craft Supplies": ["Beads", "Glue", "Paper", "Glitter"],
+      "Sewing": ["Fabric", "Threads", "Needles", "Sewing Machines"],
+      "Knitting & Crochet": ["Yarn", "Hooks", "Patterns", "Needles"],
+      "Eco-Friendly": ["Recycled Paper", "Organic Yarn", "Natural Dyes"]
+    },
+    "Travel & Luggage": {
+      "Luggage": ["Suitcases", "Backpacks", "Duffel Bags", "Carry-Ons"],
+      "Travel Accessories": ["Travel Pillows", "Adapters", "Locks", "Packing Cubes"],
+      "Outdoor Travel": ["Coolers", "Camping Chairs", "Portable Stoves", "Sleeping Pads"],
+      "Eco-Friendly": ["Recycled Luggage", "Solar Chargers", "Biodegradable Toiletries"]
+    },
+    "Industrial & Scientific": {
+      "Lab Equipment": ["Microscopes", "Beakers", "Pipettes", "Centrifuges"],
+      "Safety Supplies": ["Gloves", "Masks", "Goggles", "Hazmat Suits"],
+      "Industrial Tools": ["Welders", "Compressors", "Measuring Tools", "Lifts"],
+      "Eco-Friendly": ["Energy-Efficient Tools", "Recycled Safety Gear", "Sustainable Lab Consumables"]
+    },
+    "Luxury Goods": {
+      "Fashion": ["Designer Handbags", "Luxury Watches", "High-End Apparel"],
+      "Home": ["Crystal Decor", "Luxury Bedding", "Premium Appliances"],
+      "Jewelry": ["Diamond Rings", "Gold Necklaces", "Platinum Sets"]
+    }
+  }
